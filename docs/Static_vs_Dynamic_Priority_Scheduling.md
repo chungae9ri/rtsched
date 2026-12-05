@@ -135,5 +135,4 @@ group. See the [Zephyr scheduling documentation](https://docs.zephyrproject.org/
 
 rtsched's native EDF-style ordering is an architectural distinction for
 deadline-driven workloads. The timelines above describe ideal scheduling,
-rather than measured board behavior. Implementation validation and a fair
-board-level comparison remain recorded in [to-do.md](to-do.md).
+rather than measured board behavior.
