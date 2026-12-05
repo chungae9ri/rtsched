@@ -17,11 +17,14 @@ Board crates own hardware setup and thread and stack storage. See
 [`rtsched-boards`](https://github.com/chungae9ri/rtsched-boards) for example
 integrations.
 
+rtsched provides native EDF-style scheduling for periodic real-time jobs. Deadline-based ordering can accommodate workloads that are infeasible under strict fixed task priorities, potentially allowing more CPU capacity to support work that finishes on time.
+
 ## Documentation
 
 - [Release notes and migration from v0.1.0](CHANGELOG.md)
 - [Scheduling](docs/sched.md), [kernel timers](docs/ktimer.md), and
   [CFS run queues](docs/runq.md)
+- [Static vs. dynamic priority scheduling](docs/Static_vs_Dynamic_Priority_Scheduling.md)
 - [Threads](docs/thread.md) and [wait queues](docs/waitq.md)
 - [Message queues](docs/message_queue.md)
 - [Platform integration](docs/arch.md)
